@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=200&section=header&text=Dicky%20Adrian&fontSize=60&fontColor=c0caf5&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20Frontend%20%2F%20Full-Stack&descSize=20&descAlignY=55" width="100%" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=I+build+where+mistakes+cost+real+money;Checkout+flows+%C2%B7+Payments+%C2%B7+State+machines;React+%C2%B7+React+Native+%C2%B7+Go+%C2%B7+Rust;RAG+pipelines+%C2%B7+Applied+AI" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+software+that+quietly+lasts;Checkout+flows+%C2%B7+Payments+%C2%B7+State+machines;React+%C2%B7+React+Native+%C2%B7+Go+%C2%B7+Rust;RAG+pipelines+%C2%B7+Applied+AI" alt="typing intro" />
 
 <br />
 
